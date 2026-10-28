@@ -151,8 +151,8 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [szabgab/awesome-lists](https://github.com/szabgab/awesome-lists) - The awesome list of all the awesome lists
 * [CDCgov/SARS-CoV-2_Sequencing](https://github.com/CDCgov/SARS-CoV-2_Sequencing) - A collection of sequencing protocols and bioinformatic resources for SARS-CoV-2 sequencing.
 * [cindustries/unreal-directory](https://github.com/cindustries/unreal-directory) - Directory of useful Unreal Engine 4 resources
-* [c9s/github-taiwan](https://github.com/c9s/github-taiwan) - Taiwan Developers on Github
 * [dse/monospace-font-list](https://github.com/dse/monospace-font-list) - Work to build a list of monospace/typewriter/coding/fixed-width fonts, with completeness as the goal.
+* [c9s/github-taiwan](https://github.com/c9s/github-taiwan) - Taiwan Developers on Github
 * [EnlightenedPerlOrganisation/task-kensho](https://github.com/EnlightenedPerlOrganisation/task-kensho) - A Glimpse at an Enlightned Perl Distribution
 * [vmbrasseur/Perl_Companies](https://github.com/vmbrasseur/Perl_Companies) - A list of companies which use Perl. Initially generated from postings to jobs.perl.org. *(archived)*
 * [szabgab/perlweekly](https://github.com/szabgab/perlweekly) - A free, once a week e-mail round-up of hand-picked news and articles about Perl
@@ -172,14 +172,14 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [spencertipping/caterwaul](https://github.com/spencertipping/caterwaul) - A Javascript-to-Javascript compiler
 * [jeffreykegler/Marpa--R2](https://github.com/jeffreykegler/Marpa--R2) - Parse any language you can describe in BNF
 * [Perl-Apollo/Corinna](https://github.com/Perl-Apollo/Corinna) - Corinna - Bring Modern OO to the Core of Perl
-* [perl11/cperl](https://github.com/perl11/cperl) - A perl5 with classes, types, compilable, company friendly, security *(archived)*
+* [perl11/cperl](https://github.com/perl11/cperl) - A perl5 with classes, types, compilable, company friendly, security
 * [combinatorylogic/clike](https://github.com/combinatorylogic/clike) - A simple C-like language compiler with an extensible syntax and typed macros support
 * [trizen/sidef](https://github.com/trizen/sidef) - Sidef is a modern, expressive programming language that combines the elegance of Ruby, the versatility of Raku, and the mathematical power of a built-in computer algebra system.
 * [topaz/aoc2019-intcode](https://github.com/topaz/aoc2019-intcode) - Intcode compiler and samples from Advent of Code 2019
 * [Qucs/ADMS](https://github.com/Qucs/ADMS) - ADMS is a code generator for some of Verilog-A
 * [combinatorylogic/mbase](https://github.com/combinatorylogic/mbase) - Metaprogramming framework for .net
-* [yosshin4004/xdev68k](https://github.com/yosshin4004/xdev68k) - Cross development environment for the SHARP X68K.
 * [Perl/PPCs](https://github.com/Perl/PPCs) - This repository is for Proposed Perl Changes - proposals to change the Perl language.
+* [yosshin4004/xdev68k](https://github.com/yosshin4004/xdev68k) - Cross development environment for the SHARP X68K.
 * [rurban/perl-compiler](https://github.com/rurban/perl-compiler) - B::C - Moved over from googlecode
 * [fglock/PerlOnJava](https://github.com/fglock/PerlOnJava) - An implementation of the Perl programming language designed to run on the Java platform
 * [pegex-parser/pegex-pm](https://github.com/pegex-parser/pegex-pm) - Pegex Parser for Perl
@@ -244,11 +244,11 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [Raku/ecosystem](https://github.com/Raku/ecosystem) - Raku ecosystem – modules and more
 * [miyagawa/Carmel](https://github.com/miyagawa/Carmel) - CPAN Artifact Repository Manager
 * [avh4/elm-upgrade](https://github.com/avh4/elm-upgrade) - Upgrade Elm projects
-* [tokuhirom/Minilla](https://github.com/tokuhirom/Minilla) - Authorizing tool for CPAN modules
+* [tokuhirom/Minilla](https://github.com/tokuhirom/Minilla) - Create, test, and release Perl distributions on CPAN.
 * [andk/cpanpm](https://github.com/andk/cpanpm) - CPAN.pm
 * [tokuhirom/Perl-Build](https://github.com/tokuhirom/Perl-Build)
-* [miyagawa/cpanfile](https://github.com/miyagawa/cpanfile) - Yet another way to declare CPAN dependencies
 * [skaji/relocatable-perl](https://github.com/skaji/relocatable-perl) - self-contained, portable perl binaries
+* [miyagawa/cpanfile](https://github.com/miyagawa/cpanfile) - Yet another way to declare CPAN dependencies
 * [thaljef/Pinto](https://github.com/thaljef/Pinto) - Curate your own repository of Perl modules
 * [jizhang/perl-virtualenv](https://github.com/jizhang/perl-virtualenv) - Virtual Environment for Perl
 * [xsawyerx/module-starter](https://github.com/xsawyerx/module-starter) - Module::Starter, a tool to help create solid Perl modules from scratch
@@ -267,8 +267,8 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [koknat/callGraph](https://github.com/koknat/callGraph) - A multi-language tool which parses source code for function definitions and calls
 * [check-spelling/check-spelling](https://github.com/check-spelling/check-spelling) - Spelling checker action to check spelling in repositories / pull requests / commits
 * [petersenna/codeviz](https://github.com/petersenna/codeviz) - CodeViz: A CallGraph Visualiser
-* [lvc/abi-dumper](https://github.com/lvc/abi-dumper) - Dump ABI of an ELF object containing DWARF debug info
 * [Perl-Critic/Perl-Critic](https://github.com/Perl-Critic/Perl-Critic) - The leading static analyzer for Perl. Configurable, extensible, powerful.
+* [lvc/abi-dumper](https://github.com/lvc/abi-dumper) - Dump ABI of an ELF object containing DWARF debug info
 * [lvc/abi-tracker](https://github.com/lvc/abi-tracker) - A tool to visualize ABI changes timeline of a C/C++ software library
 * [perltidy/perltidy](https://github.com/perltidy/perltidy) - Perl::Tidy, a source code formatter for Perl
 * [moznion/Perl-Lint](https://github.com/moznion/Perl-Lint) - Yet Another Perl Source Code Linter
@@ -312,8 +312,8 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [FractalBoy/perl-language-server](https://github.com/FractalBoy/perl-language-server)
 * [PadreIDE/Padre](https://github.com/PadreIDE/Padre) - Offical repository of the core Padre code
 * [Ibmurai/Markdown.codaplugin](https://github.com/Ibmurai/Markdown.codaplugin) - A Markdown plugin for Coda.
-* [ice1000/NppExtension](https://github.com/ice1000/NppExtension) - :smiley: Language extension for notepad++
 * [liyanage/xcode-text-macros](https://github.com/liyanage/xcode-text-macros) - Some XCode text macros plus a macro overview HTML page generator
+* [ice1000/NppExtension](https://github.com/ice1000/NppExtension) - :smiley: Language extension for notepad++
 * [jploski/epic-ide](https://github.com/jploski/epic-ide) - EPIC - Eclipse Perl Integration (new official repository!)
 * [aki2o/plsense](https://github.com/aki2o/plsense) - Omni completion tool for Perl
 * [Blaizer/ModernPerl-sublime](https://github.com/Blaizer/ModernPerl-sublime) - Perl syntax highlighting for Sublime Text that isn't outdated
@@ -357,7 +357,6 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [gshank/html-formhandler](https://github.com/gshank/html-formhandler) - a Perl Moose HTML form handler
 * [typester/ark-perl](https://github.com/typester/ark-perl)
 * [Kelp-framework/Kelp](https://github.com/Kelp-framework/Kelp) - Main repository of the Kelp web framework
-* [preaction/Yancy](https://github.com/preaction/Yancy) - The Best Web Framework Deserves the Best Content Management System
 * [masak/web](https://github.com/masak/web) - A Perl 6 web framework
 * [sartak/webmachine-perl](https://github.com/sartak/webmachine-perl) - A Perl port of Webmachine
 * [iinteractive/OX](https://github.com/iinteractive/OX) - the hardest working two letters in Perl
@@ -366,7 +365,7 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [leejo/CGI.pm](https://github.com/leejo/CGI.pm) - The CGI.pm perl module
 * [jamadam/mojo-legacy](https://github.com/jamadam/mojo-legacy) - mojo for Perl-5.8.7
 * [jonswar/perl-poet](https://github.com/jonswar/perl-poet) - Perl Poet distribution
-* [livedoor/Sledge](https://github.com/livedoor/Sledge) - ancient Perl Web Application Framework.
+* [livedoor/Sledge](https://github.com/livedoor/Sledge) - ancient Perl Web Application Framework. *(archived)*
 * [vti/plack-middleware-socketio](https://github.com/vti/plack-middleware-socketio) - Socket.IO Perl/Plack implementation DEPRECATED USE PocketIO INSTEAD
 * [markstos/CGI--Application](https://github.com/markstos/CGI--Application) - A Perl framework for building reusable web-applications
 
@@ -409,7 +408,7 @@ A curated list of awesome Perl frameworks, libraries and software.
 
 * [ocpi/ocpi](https://github.com/ocpi/ocpi) - The Open Charge Point Interface (OCPI) allows for a scalable, automated roaming setup between Charge Point Operators and e-Mobility Service Providers. It supports authorisation, charge point information exchange (incl transaction events), charge detail record exchange and finally, the exchange of smart-charging commands between parties.
 * [leedo/noembed](https://github.com/leedo/noembed) - oEmbed gateway service with additional non-oEmbed sources
-* [Ensembl/ensembl-rest](https://github.com/Ensembl/ensembl-rest) - Language agnostic RESTful data access to Ensembl data over HTTP
+* [Ensembl/ensembl-rest](https://github.com/Ensembl/ensembl-rest) - Language agnostic RESTful data access to Ensembl data over HTTP *(archived)*
 * [jloh/geojs](https://github.com/jloh/geojs) - Geo-location lookup API
 * [SPORE/specifications](https://github.com/SPORE/specifications) - SPORE specifications
 * [graphql-perl/graphql-perl](https://github.com/graphql-perl/graphql-perl) - GraphQL in Perl 5
@@ -490,8 +489,8 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [mojolicious/mojo-pg](https://github.com/mojolicious/mojo-pg) - Mojolicious :heart: PostgreSQL
 * [perl5-dbi/dbi](https://github.com/perl5-dbi/dbi) - DBI - The Perl 5 Database Interface
 * [elastic/elasticsearch-perl](https://github.com/elastic/elasticsearch-perl) - Official Perl low-level client for Elasticsearch.
-* [nekokak/p5-Teng](https://github.com/nekokak/p5-Teng) - simple DBI wrapper/ORMapper
 * [elliotchance/mbzdb](https://github.com/elliotchance/mbzdb) - 🎵 Port of the MusicBrainz database to run on other RDBMSs with replication (previously named MB_MySQL.) *(archived)*
+* [nekokak/p5-Teng](https://github.com/nekokak/p5-Teng) - simple DBI wrapper/ORMapper
 * [dbsrgits/sql-translator](https://github.com/dbsrgits/sql-translator) - SQL::Translator (SQLFairy)
 * [kraih/mango](https://github.com/kraih/mango) - :see_no_evil: Pure-Perl non-blocking I/O MongoDB driver *(archived)*
 * [perl5-dbi/DBD-mysql](https://github.com/perl5-dbi/DBD-mysql) - MySQL driver for the Perl5 Database Interface (DBI)
@@ -534,8 +533,8 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [masukomi/jsonpath-perl](https://github.com/masukomi/jsonpath-perl) - Perl port of JSONPath *(archived)*
 * [ranguard/text-vcard](https://github.com/ranguard/text-vcard) - Perl package to edit and create vCard(s) (RFC 2426)
 * [ingydotnet/yaml-pm](https://github.com/ingydotnet/yaml-pm) - YAML Perl Module
-* [naoya/perl-Text-LTSV](https://github.com/naoya/perl-Text-LTSV) - Text::LTSV - Labeled Tab Separated Value manipulator
 * [sid5432/pubOTDR](https://github.com/sid5432/pubOTDR) - Simple OTDR SOR file parser (Perl)
+* [naoya/perl-Text-LTSV](https://github.com/naoya/perl-Text-LTSV) - Text::LTSV - Labeled Tab Separated Value manipulator
 * [marcschwartz/WriteXLS](https://github.com/marcschwartz/WriteXLS) - CRAN Package WriteXLS: Cross-platform Perl based R function to create Excel 2003 (XLS) and Excel 2007 (XLSX) files from one or more data frames. Each data frame will be written to a separate named worksheet in the Excel spreadsheet. The worksheet name will be the name of the data frame it contains or can be specified by the user.
 
 ### Caching and Queues
@@ -559,10 +558,10 @@ A curated list of awesome Perl frameworks, libraries and software.
 
 * [ciprian-chelba/1-billion-word-language-modeling-benchmark](https://github.com/ciprian-chelba/1-billion-word-language-modeling-benchmark) - Formerly known as code.google.com/p/1-billion-word-language-modeling-benchmark
 * [ko-ichi-h/khcoder](https://github.com/ko-ichi-h/khcoder) - KH Coder: for Quantitative Content Analysis or Text Mining
-* [zaf/asterisk-speech-recog](https://github.com/zaf/asterisk-speech-recog) - Speech recognition script for Asterisk that uses google's speech engine.
 * [isi-nlp/uroman](https://github.com/isi-nlp/uroman) - Universal Romanizer that can convert any unicode script to roman (latin) script
-* [zaf/asterisk-googletts](https://github.com/zaf/asterisk-googletts) - Asterisk AGI script that uses Google's translate text to speech service.
+* [zaf/asterisk-speech-recog](https://github.com/zaf/asterisk-speech-recog) - Speech recognition script for Asterisk that uses google's speech engine.
 * [UniversalDependencies/tools](https://github.com/UniversalDependencies/tools) - Various utilities for processing the data.
+* [zaf/asterisk-googletts](https://github.com/zaf/asterisk-googletts) - Asterisk AGI script that uses Google's translate text to speech service.
 * [strubell/LISA](https://github.com/strubell/LISA) - Linguistically-Informed Self-Attention implemented in TensorFlow
 * [pltrdy/files2rouge](https://github.com/pltrdy/files2rouge) - Calculating ROUGE score between two files (line-by-line)
 * [shayneobrien/coreference-resolution](https://github.com/shayneobrien/coreference-resolution) - Efficient and clean PyTorch reimplementation of "End-to-end Neural Coreference Resolution" (Lee et al., EMNLP 2017).
@@ -577,8 +576,8 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [nassosoassos/sail_align](https://github.com/nassosoassos/sail_align) - SailAlign is an open-source software toolkit for robust long speech-text alignment implementing an adaptive, iterative speech recognition and text alignment scheme that allows for the processing of very long (and possibly noisy) audio and is robust to transcription errors. It is mainly written as a perl library but its functionality also depends on freely available software, namely HTK, srilm and sclite.
 * [julius-speech/segmentation-kit](https://github.com/julius-speech/segmentation-kit) - Speech Segmentation Toolkit using Julius
 * [zamiron/ru4sphinx](https://github.com/zamiron/ru4sphinx) - Creating Russian voice model for cmu-sphinx
-* [UniversalDependencies/UD_Russian-SynTagRus](https://github.com/UniversalDependencies/UD_Russian-SynTagRus) - Russian data from the SynTagRus corpus.
 * [g0v/moedict-data-twblg](https://github.com/g0v/moedict-data-twblg) - 臺灣閩南語常用詞辭典 資料檔
+* [UniversalDependencies/UD_Russian-SynTagRus](https://github.com/UniversalDependencies/UD_Russian-SynTagRus) - Russian data from the SynTagRus corpus.
 * [conll/reference-coreference-scorers](https://github.com/conll/reference-coreference-scorers) - This is the reference implementation of commonly used coreference metrics.
 * [laurieburchell/open-lid-dataset](https://github.com/laurieburchell/open-lid-dataset) - Repository accompanying "An Open Dataset and Model for Language Identification" (Burchell et al., 2023)
 * [Sundy1219/eesen-for-thchs30](https://github.com/Sundy1219/eesen-for-thchs30) - ASR for Chinese Mandarin
@@ -649,16 +648,16 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [rfc1036/kit-censura](https://github.com/rfc1036/kit-censura) - Software used to censor the Internet in Italy
 * [abh/pgeodns](https://github.com/abh/pgeodns) - Geographic Perl Nameserver
 * [AMS-IX/arpsponge](https://github.com/AMS-IX/arpsponge) - AMS-IX ARPsponge Project
-* [zhou0/shadowsocks-perl](https://github.com/zhou0/shadowsocks-perl) - An asynchronous, non-blocking shadowsocks client and server written in Perl.
 * [netdisco/snmp-info](https://github.com/netdisco/snmp-info) - SNMP::Info - Perl Interface to Network devices and MIBs through SNMP
-* [noxxi/p5-io-socket-ssl](https://github.com/noxxi/p5-io-socket-ssl) - IO::Socket::SSL Perl Module
+* [zhou0/shadowsocks-perl](https://github.com/zhou0/shadowsocks-perl) - An asynchronous, non-blocking shadowsocks client and server written in Perl.
 * [ImKKingshuk/USBoverSSH](https://github.com/ImKKingshuk/USBoverSSH) - USBoverSSH - Seamlessly Connect USB Devices Over SSH! 🚀✨ Leverage the power of USBoverSSH to establish secure connections between USB devices and remote hosts. Effortlessly bridge the gap between local and remote USB devices, ensuring smooth communication over SSH. 🌐🔒 Embark on a journey of secure USB connectivity with USBoverSSH.
+* [noxxi/p5-io-socket-ssl](https://github.com/noxxi/p5-io-socket-ssl) - IO::Socket::SSL Perl Module
 * [robinbowes/net-udap](https://github.com/robinbowes/net-udap) - Net::UDAP is a Perl module to configure the Logitech SqueezeBox Receiver (SBR) from a PC, i.e. without requiring a SqueezeBox Controller (SBC) *(archived)*
 * [njh/perl-net-sdp](https://github.com/njh/perl-net-sdp) - Perl Module : Session Description Protocol (rfc2327)
 * [semifor/twirc](https://github.com/semifor/twirc) - Twitter / IRC gateway in perl *(archived)*
 * [salva/p5-Net-OpenSSH](https://github.com/salva/p5-Net-OpenSSH) - Perl SSH client built on top of OpenSSH
-* [KKBOX/mpdnsd-perl](https://github.com/KKBOX/mpdnsd-perl) - Marco Polo DNS Daemon
 * [proxmox/pve-firewall](https://github.com/proxmox/pve-firewall) - Firewall test scripts
+* [KKBOX/mpdnsd-perl](https://github.com/KKBOX/mpdnsd-perl) - Marco Polo DNS Daemon
 * [perl-ldap/perl-ldap](https://github.com/perl-ldap/perl-ldap) - Perl LDAP client library
 * [gbarr/perl-libnet](https://github.com/gbarr/perl-libnet) - perl libnet library *(archived)*
 * [rkitover/net-ssh2](https://github.com/rkitover/net-ssh2) - Net::SSH2 perl module using libssh2
@@ -685,8 +684,8 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [stf-storage/stf](https://github.com/stf-storage/stf) - STF - Distributed Object Storage (Perl/MySQL/(Q4M|TheSchwartz|Resque|Redis)/Memcached)
 * [kentaro/serf-hosts](https://github.com/kentaro/serf-hosts)
 * [mtve/yazecminer](https://github.com/mtve/yazecminer) - yet another ZEC miner
-* [cosimo/TicketServer](https://github.com/cosimo/TicketServer) - Flickr-like Ticket Server implemented with Perl + DBI + MySQL
 * [proxmox/pve-ha-manager](https://github.com/proxmox/pve-ha-manager) - Proxmox VE High Availabillity Manager - read-only source mirror
+* [cosimo/TicketServer](https://github.com/cosimo/TicketServer) - Flickr-like Ticket Server implemented with Perl + DBI + MySQL
 
 ### Cloud and Infrastructure
 
@@ -722,9 +721,9 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [CircleCI-Archived/dockerfile-wizard](https://github.com/CircleCI-Archived/dockerfile-wizard) - Use CircleCI to build custom Docker images with combinations of common languages/dependencies *(archived)*
 * [ibm-cloud-architecture/refarch-privatecloud](https://github.com/ibm-cloud-architecture/refarch-privatecloud) - This project provides guidance on how to deploy IBM Private Cloud
 * [thoughtpolice/eris](https://github.com/thoughtpolice/eris) - Serve your /nix/store directory over the internet :sparkles:
+* [proxmox/pve-common](https://github.com/proxmox/pve-common) - Proxmox Project's Common Perl Code
 * [Netflix-Skunkworks/jenkins-cli](https://github.com/Netflix-Skunkworks/jenkins-cli) - Simple Jenkins Command Line Interface
 * [plone/ansible-playbook](https://github.com/plone/ansible-playbook) - An Ansible playbook for automated deployment of full-stack Plone servers.
-* [proxmox/pve-common](https://github.com/proxmox/pve-common) - Proxmox Project's Common Perl Code
 * [pplu/aws-map](https://github.com/pplu/aws-map) - Make a network graph of an AWS region
 * [openresty/opsboy](https://github.com/openresty/opsboy) - A rule-based sysadmin tool that helps setting up complex environment for blank machines
 * [wtsi-hgi/docker-proxify](https://github.com/wtsi-hgi/docker-proxify) - Allows building and running docker container images from behind a corporate proxy
@@ -786,8 +785,8 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [librenms/librenms-agent](https://github.com/librenms/librenms-agent) - LibreNMS Agent & Scripts
 * [joemiller/collectd-graphite](https://github.com/joemiller/collectd-graphite) - collectd plugin for sending data to graphite
 * [darold/squidanalyzer](https://github.com/darold/squidanalyzer) - Squid Analyzer parses Squid proxy access log and reports general statistics about hits, bytes, users, networks, top URLs, and top second level domains. Statistic reports are oriented toward user and bandwidth control.
-* [v-zhuravlev/zabbix-notify](https://github.com/v-zhuravlev/zabbix-notify) - Notify alarms from Zabbix to Slack Hipchat and PagerDuty *(archived)*
 * [ClickHouse/pg_stat_ch](https://github.com/ClickHouse/pg_stat_ch)
+* [v-zhuravlev/zabbix-notify](https://github.com/v-zhuravlev/zabbix-notify) - Notify alarms from Zabbix to Slack Hipchat and PagerDuty *(archived)*
 * [BaldMansMojo/check_vmware_esx](https://github.com/BaldMansMojo/check_vmware_esx) - chech_vmware_esx Fork of check_vmware_api.pl
 * [iamcal/Flickr-StatsD](https://github.com/iamcal/Flickr-StatsD) - Mirror of code.flickr.com: Flickr-StatsD
 * [netdisco/netdisco-mibs](https://github.com/netdisco/netdisco-mibs) - Collection of SNMP MIB files included in Netdisco
@@ -806,8 +805,8 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [dheiland-r7/snmp](https://github.com/dheiland-r7/snmp) - SNMP data gather scripts
 * [eculver/memcache-top](https://github.com/eculver/memcache-top) - "top" for memcache - watch the traffic and other stats in real-time. Yoikes. Forked from Nicholas Tang's Google Code project.
 * [darold/sendmailanalyzer](https://github.com/darold/sendmailanalyzer) - Sendmail log Analyzer is a tool to monitor sendmail usage and generate HTML and graph reports. It reports all you ever wanted to know about email trafic on your network. You can also use it in ISP environment with per domain and per mailbox report.
-* [SteScho/manubulon-snmp](https://github.com/SteScho/manubulon-snmp) - Set of Icinga/Nagios plugins to check hosts and hardware with the SNMP protocol.
 * [Napsty/check_smart](https://github.com/Napsty/check_smart) - Monitoring Plugin to check hard drives, solid state drives and NVMe drives using SMART
+* [SteScho/manubulon-snmp](https://github.com/SteScho/manubulon-snmp) - Set of Icinga/Nagios plugins to check hosts and hardware with the SNMP protocol.
 * [kcsinclair/mibs](https://github.com/kcsinclair/mibs) - A collection of MIBS used for SNMP I have accumulated over the last 20+ years, works with NET-SNMP tools.
 * [willixix/naglio-plugins](https://github.com/willixix/naglio-plugins) - Monitoring Plugins by William Leibzon
 * [masterzen/mysql-snmp](https://github.com/masterzen/mysql-snmp) - Net-SNMP perl agent for monitoring MySQL servers
@@ -842,8 +841,8 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [simmel/urxvt-resize-font](https://github.com/simmel/urxvt-resize-font) - URxvt Perl extension for resizing the font
 * [cmatsuoka/figlet-fonts](https://github.com/cmatsuoka/figlet-fonts) - A collection of fonts for FIGlet
 * [bkendzior/cowfiles](https://github.com/bkendzior/cowfiles) - ASCII cowfiles for cowsay
-* [stepb/urxvt-tabbedex](https://github.com/stepb/urxvt-tabbedex) - Tabbed plugin for rxvt-unicode with many enhancements
 * [dequis/tmux-url-select](https://github.com/dequis/tmux-url-select) - Keyboard based URL selector that integrates with tmux
+* [stepb/urxvt-tabbedex](https://github.com/stepb/urxvt-tabbedex) - Tabbed plugin for rxvt-unicode with many enhancements
 * [gryf/tabbedalt](https://github.com/gryf/tabbedalt) - Extended tabbed plugin for rxvt-unicode (urxvt)
 * [pkkolos/urxvt-scripts](https://github.com/pkkolos/urxvt-scripts) - A small collection of perl extensions for the rxvt-unicode terminal emulator *(archived)*
 * [dams/curses-toolkit](https://github.com/dams/curses-toolkit) - Curses::Toolkit perl module
@@ -867,15 +866,15 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [convos-chat/convos](https://github.com/convos-chat/convos) - Convos :busts_in_silhouette: is the simplest way to use IRC in your browser
 * [openfoodfacts/openfoodfacts-server](https://github.com/openfoodfacts/openfoodfacts-server) - Open Food Facts database, API server and web interface - 🐪🦋 Perl, CSS and JS coders welcome 😊 For helping in Python, see Robotoff or taxonomy-editor
 * [bestpractical/rt](https://github.com/bestpractical/rt) - Request Tracker, an enterprise-grade issue tracking system
-* [andrewning/sortphotos](https://github.com/andrewning/sortphotos) - SortPhotos is a Python script that organizes photos and videos into folders using date/time information
 * [metabrainz/musicbrainz-server](https://github.com/metabrainz/musicbrainz-server) - Server for the MusicBrainz project (website, API, database tools)
+* [andrewning/sortphotos](https://github.com/andrewning/sortphotos) - SortPhotos is a Python script that organizes photos and videos into folders using date/time information
 * [duncs/clusterssh](https://github.com/duncs/clusterssh) - Cluster SSH - Cluster Admin Via SSH
 * [webmin/authentic-theme](https://github.com/webmin/authentic-theme) - Official theme for the best server management panel of the 21st Century
 * [bugzilla/bugzilla](https://github.com/bugzilla/bugzilla) - Official repository for the Bugzilla bug tracking system. Report bugs to https://bugzilla.mozilla.org/enter_bug.cgi?product=Bugzilla&format=__default__ . Main website:
 * [shanleiguang/vYinn](https://github.com/shanleiguang/vYinn) - 中文古籍印章製作工具 Chinese Ancient Seals Design Tool
 * [shutter-project/shutter](https://github.com/shutter-project/shutter) - Screenshot tool for Linux
-* [zentyal/zentyal](https://github.com/zentyal/zentyal) - Linux Small Business Server
 * [mysociety/fixmystreet](https://github.com/mysociety/fixmystreet) - This is mySociety's popular map-based reporting platform: easy to install in new countries and regions
+* [zentyal/zentyal](https://github.com/zentyal/zentyal) - Linux Small Business Server
 * [znuny/Znuny](https://github.com/znuny/Znuny) - Znuny is a free, open-source, and versatile web-based ticketing system for Customer Service, Help Desk, IT Service Management, and more. It is built for transparency and long-term sustainability and is highly tailorable to your organization's needs.
 * [trizen/pipe-viewer](https://github.com/trizen/pipe-viewer) - A lightweight YouTube client for Linux, without requiring an API key.
 * [iberianpig/xSwipe](https://github.com/iberianpig/xSwipe) - Multitouch gestures with synaptics driver on X11, Linux *(archived)*
@@ -896,30 +895,30 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [ldidry/lstu](https://github.com/ldidry/lstu) - Lightweight URL shortener. Read-only mirror of https://framagit.org/fiat-tux/hat-softwares/lstu
 * [perseo22/pacmanager](https://github.com/perseo22/pacmanager) - Perl/GTK Gnome SSH GUI on steroids. Configure SSH/Telnet connections: users, passwords, EXPECT regular expressions, macros, ...
 * [dreamwidth/dreamwidth](https://github.com/dreamwidth/dreamwidth) - Dreamwidth's open source repository
-* [miyagawa/github-growler](https://github.com/miyagawa/github-growler) - Growl github updates
 * [MarkWheadon/velocity-painting](https://github.com/MarkWheadon/velocity-painting) - #VelocityPainting: patterning 3D prints by modulating the print speed
+* [miyagawa/github-growler](https://github.com/miyagawa/github-growler) - Growl github updates
 * [squentin/gmusicbrowser](https://github.com/squentin/gmusicbrowser) - jukebox for large collections of music
 * [bandiaozimu/dj_voice_organize](https://github.com/bandiaozimu/dj_voice_organize) - 同人音声资料库系统
 * [somenonymous/OshiUpload](https://github.com/somenonymous/OshiUpload) - Ephemeral file sharing engine
 * [trizen/obmenu-generator](https://github.com/trizen/obmenu-generator) - A fast menu generator for the Openbox Window Manager.
-* [miyagawa/plagger](https://github.com/miyagawa/plagger) - Pluggable RSS/Atom aggregator
 * [derf/travelynx](https://github.com/derf/travelynx) - Traewelling-inspired journey logger with realtime data
+* [miyagawa/plagger](https://github.com/miyagawa/plagger) - Pluggable RSS/Atom aggregator
 * [justingit/dada-mail](https://github.com/justingit/dada-mail) - Self-Hosted, Full Featured, Email Mailing List Manager. Announcement + Discussion Lists, Web-based Installer, Installs with minimal dependencies, sendmail/SMTP/Amazon SES supported
-* [mozilla/bmo](https://github.com/mozilla/bmo) - bugzilla.mozilla.org source - report issues here: https://bugzilla.mozilla.org/enter_bug.cgi?product=bugzilla.mozilla.org
 * [marchyman/GeoTag](https://github.com/marchyman/GeoTag) - Image geo location editing for macOS. Instructions and a .dmg of the current version are on the application home page.
+* [mozilla/bmo](https://github.com/mozilla/bmo) - bugzilla.mozilla.org source - report issues here: https://bugzilla.mozilla.org/enter_bug.cgi?product=bugzilla.mozilla.org
 * [chelseybadau/iOSMessageExport](https://github.com/chelseybadau/iOSMessageExport) - *(archived)*
 * [xchataqua/xchataqua](https://github.com/xchataqua/xchataqua) - An IRC client, OS X native front-end for XChat ( http://itunes.apple.com/app/id447521961 )
-* [nriley/Pester](https://github.com/nriley/Pester) - Simple, disposable alarms and timers for macOS.
 * [jamesphotography/SuperPicky](https://github.com/jamesphotography/SuperPicky) - Ai Powered Bird Photography Culling Tools
+* [nriley/Pester](https://github.com/nriley/Pester) - Simple, disposable alarms and timers for macOS.
 * [BitMOE/PortableHexo](https://github.com/BitMOE/PortableHexo) - A Portable version of Hexo
 * [webmin/usermin](https://github.com/webmin/usermin) - Usermin source code
 * [cschneid/irclogger](https://github.com/cschneid/irclogger) - Sinatra based irclogger.com
 * [john-bokma/tumblelog](https://github.com/john-bokma/tumblelog) - A static tumblelog generator available as both a Perl and Python version
 * [mojomojo/mojomojo](https://github.com/mojomojo/mojomojo) - A Catalyst & DBIx::Class powered Wiki.
 * [ingydotnet/vroom-pm](https://github.com/ingydotnet/vroom-pm) - Vim Based Slideshow Presentations
+* [joz-k/ios_backup_extractor](https://github.com/joz-k/ios_backup_extractor) - iOS backup media extraction tool (photos, videos)
 * [NicolasGuilloux/blade-shadow-beta](https://github.com/NicolasGuilloux/blade-shadow-beta) - Various documentation and tools for Shadow on Linux maintained by community *(archived)*
 * [miyagawa/remedie](https://github.com/miyagawa/remedie) - perl based pluggable media center application *(archived)*
-* [joz-k/ios_backup_extractor](https://github.com/joz-k/ios_backup_extractor) - iOS backup media extraction tool (photos, videos)
 * [foswiki/distro](https://github.com/foswiki/distro) - START HERE! This is the Foswiki project "Distribution". It is a monolith repository with the core + default extensions.
 * [jmacdotorg/plerd](https://github.com/jmacdotorg/plerd) - Ultralight Dropbox-friendly Markdown-based blogging.
 * [Gilwyad/mailnesia.com](https://github.com/Gilwyad/mailnesia.com) - Anonymous Email in Seconds
@@ -944,8 +943,8 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [WindyCloudCute/LANraragi_Chinese](https://github.com/WindyCloudCute/LANraragi_Chinese) - 全新稳定更新的LANraragi中文汉化翻译项目 *(archived)*
 * [eserte/bbbike](https://github.com/eserte/bbbike) - BBBike
 * [dgl/cgiirc](https://github.com/dgl/cgiirc) - CGI:IRC web based IRC client
-* [memowe/contenticious](https://github.com/memowe/contenticious) - A simple file based "CMS" on Mojo steroids! *(archived)*
 * [Grinnz/perldoc-browser](https://github.com/Grinnz/perldoc-browser) - Perldoc Browser
+* [memowe/contenticious](https://github.com/memowe/contenticious) - A simple file based "CMS" on Mojo steroids! *(archived)*
 * [Real-Gecko/Filemin](https://github.com/Real-Gecko/Filemin) - File manager for Webmin written completely in perl
 * [trizen/menutray](https://github.com/trizen/menutray) - An application menu through a GTK+ tray status icon.
 * [yoe/SReview](https://github.com/yoe/SReview) - sreview review system
@@ -959,9 +958,9 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [statico/cadubi](https://github.com/statico/cadubi) - :art: Creative ASCII Drawing Utility By Ian (1997)
 * [dasdom/CreateAppStoreBill](https://github.com/dasdom/CreateAppStoreBill) - A perl script and tex files to create bills for the German tax office from Apple's financial reports.
 * [mahlonsmith/shelldap](https://github.com/mahlonsmith/shelldap) - A handy shell-like interface for browsing LDAP servers and editing their content. It keeps command history, has sane autocompletes, credential caching, site-wide and individual configs, and it's fun to say. Shelldap! Shelldap! Shelldap!
+* [Tekki/sql-ledger](https://github.com/Tekki/sql-ledger) - SQL-Ledger ERP, the most advanced version.
 * [jberger/Zoidberg](https://github.com/jberger/Zoidberg) - A modular perl shell
 * [klenin/cats-main](https://github.com/klenin/cats-main) - Programming contest control system
-* [Tekki/sql-ledger](https://github.com/Tekki/sql-ledger) - SQL-Ledger ERP, the most advanced version.
 * [vti/showmethedesktop](https://github.com/vti/showmethedesktop) - Perl + VNC + WebSockets + HTML5 Canvas
 * [LibreCat/LibreCat](https://github.com/LibreCat/LibreCat) - A publication management system *(archived)*
 * [CiderWebmail/CiderWebmail](https://github.com/CiderWebmail/CiderWebmail) - Perl/Catalyst/AJAX based Webmail
@@ -970,9 +969,9 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [yusukebe/App-revealup](https://github.com/yusukebe/App-revealup) - HTTP Server app for viewing Markdown formatted text as slides
 * [perigrin/blawd](https://github.com/perigrin/blawd) - Simple Blogging Software in Perl, similar to blosxome or Jekyll
 * [trapd00r/pimpd2](https://github.com/trapd00r/pimpd2) - Perl Interface for the Music Player Daemon 2 | http://search.cpan.org/dist/App-Pimpd/
-* [Flameborn/Kiramoji](https://github.com/Flameborn/Kiramoji) - Kiramoji is a modified version of the popular anonymous message board: Kareha.
 * [gflohr/qgoda](https://github.com/gflohr/qgoda) - Qgoda (pronounce: yagoda!) is an extensible static site generator with arbitrary taxonomies and cross-links and a strong focus on multilanguage facilities.
 * [xtaran/wApua](https://github.com/xtaran/wApua) - web browser for WAP WML pages
+* [Flameborn/Kiramoji](https://github.com/Flameborn/Kiramoji) - Kiramoji is a modified version of the popular anonymous message board: Kareha.
 * [isgphys/BaNG](https://github.com/isgphys/BaNG) - Backup Next Generation for Linux & Mac using rsync (support hardlinks and btrfs snapshots), Web-Frontend, Statistics, History-Merger)
 * [eserte/cpan-testers-matrix](https://github.com/eserte/cpan-testers-matrix) - the code behind matrix.cpantesters.org
 * [skx/markdownshare.com](https://github.com/skx/markdownshare.com) - The code which was previously used at http://markdownshare.com/ *(archived)*
@@ -1058,8 +1057,8 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [kensanata/sitelen-mute](https://github.com/kensanata/sitelen-mute) - a static image gallery creator
 * [dnsforge-repo/xteve](https://github.com/dnsforge-repo/xteve) - Latest Dockerized xTeVe v2.2.x IPTV proxy with Guide2go, zap2XML, Crond & Perl Support.
 * [typester/kamaitachi](https://github.com/typester/kamaitachi) - perl flash media server
-* [lstein/Perl-GD](https://github.com/lstein/Perl-GD) - Perl GD module for bitmap graphics
 * [shanleiguang/vQi](https://github.com/shanleiguang/vQi) - 圍棋SGF棋譜文件轉中式古棋譜圖 - Go SGF to images of Chinese ancient style
+* [lstein/Perl-GD](https://github.com/lstein/Perl-GD) - Perl GD module for bitmap graphics
 * [tonycoz/imager](https://github.com/tonycoz/imager) - Imager - image manipulation from perl.
 * [LaTeX-Package-Repositories/pdfcrop](https://github.com/LaTeX-Package-Repositories/pdfcrop) - pdfcrop perl utility
 * [geuma/pDLNA](https://github.com/geuma/pDLNA) - perl DLNA MediaServer
@@ -1115,9 +1114,9 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [modzero/mod0BurpUploadScanner](https://github.com/modzero/mod0BurpUploadScanner) - HTTP file upload scanner for Burp Proxy *(archived)*
 * [philsmd/7z2hashcat](https://github.com/philsmd/7z2hashcat) - extract information from password-protected .7z archives (and .sfx files) such that you can crack these "hashes" with hashcat
 * [shirkdog/pulledpork](https://github.com/shirkdog/pulledpork) - Pulled Pork for Snort and Suricata rule management (from Google code)
-* [rapid7/metasploit-vulnerability-emulator](https://github.com/rapid7/metasploit-vulnerability-emulator) - Created by Jin Qian via the GitHub Connector *(archived)*
 * [dave-theunsub/clamtk](https://github.com/dave-theunsub/clamtk) - An easy to use, light-weight, on-demand virus scanner for Linux systems
 * [mrash/psad](https://github.com/mrash/psad) - psad: Intrusion Detection and Log Analysis with iptables
+* [rapid7/metasploit-vulnerability-emulator](https://github.com/rapid7/metasploit-vulnerability-emulator) - Created by Jin Qian via the GitHub Connector *(archived)*
 * [OWASP/O-Saft](https://github.com/OWASP/O-Saft) - O-Saft - OWASP SSL advanced forensic tool
 * [Aetherinox/csf-firewall](https://github.com/Aetherinox/csf-firewall) - ConfigServer Security & Firewall (CSF) - Robust linux iptables/nftables firewall & free ipset blocklist service.
 * [MaxKellermann/ferm](https://github.com/MaxKellermann/ferm) - ferm is a frontend for iptables
@@ -1167,17 +1166,17 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [convisolabs/CVE-2021-22204-exiftool](https://github.com/convisolabs/CVE-2021-22204-exiftool) - Python exploit for the CVE-2021-22204 vulnerability in Exiftool
 * [interference-security/kali-windows-binaries](https://github.com/interference-security/kali-windows-binaries) - Windows binaries from Kali Linux : http://git.kali.org/gitweb/?p=packages/windows-binaries.git;a=summary
 * [noxxi/p5-app-dubioushttp](https://github.com/noxxi/p5-app-dubioushttp) - use ambiguous HTTP to circumvent security systems
-* [0x646e78/bluesniff](https://github.com/0x646e78/bluesniff) - Bluesniff
 * [mfazrinizar/FazScan](https://github.com/mfazrinizar/FazScan) - | FazScan is a Perl program to do some vulnerability scanning and pentesting |
-* [spamhaus/spamassassin-dqs](https://github.com/spamhaus/spamassassin-dqs) - Spamhaus code for the Spamassassin plugin. See https://docs.spamhaustech.com/40-real-world-usage/SpamAssassin/000-intro.html
+* [0x646e78/bluesniff](https://github.com/0x646e78/bluesniff) - Bluesniff
 * [rwx-777/WPA2-FritzBox-Pswd-Wordlist-Generator](https://github.com/rwx-777/WPA2-FritzBox-Pswd-Wordlist-Generator) - This Script will produce all of the WPA2 Passwords used by various Router companies aswell as Fritzbox. All of these Passwords will be 16 Numbers in length. So it could get a bit large.
+* [spamhaus/spamassassin-dqs](https://github.com/spamhaus/spamassassin-dqs) - Spamhaus code for the Spamassassin plugin. See https://docs.spamhaustech.com/40-real-world-usage/SpamAssassin/000-intro.html
 * [d4t4king/lynis-report-converter](https://github.com/d4t4king/lynis-report-converter) - Manageable report from lynis text output, in various formats.
-* [postfwd/postfwd](https://github.com/postfwd/postfwd) - Postfwd - http://www.postfwd.org
-* [cmlh/Maltego-Facebook](https://github.com/cmlh/Maltego-Facebook) - Maltego Local Transforms for Facebook
 * [corazawaf/coraza-nginx](https://github.com/corazawaf/coraza-nginx) - Coraza NGINX Experimental Connector
+* [postfwd/postfwd](https://github.com/postfwd/postfwd) - Postfwd - http://www.postfwd.org
 * [hknutzen/Netspoc](https://github.com/hknutzen/Netspoc) - A network security policy compiler. Netspoc is targeted at environments with a large number of firewalls and admins. Firewall rules are derived from a single rule set. Supported are Cisco IOS, ASA, Palo-Alto, VMware NSX gateway firewalls and IPTables.
-* [xxgrunge/sqlninja](https://github.com/xxgrunge/sqlninja) - SQL Injection Tool
+* [cmlh/Maltego-Facebook](https://github.com/cmlh/Maltego-Facebook) - Maltego Local Transforms for Facebook
 * [codewatchorg/cpscam](https://github.com/codewatchorg/cpscam) - Bypass captive portals by impersonating inactive users
+* [xxgrunge/sqlninja](https://github.com/xxgrunge/sqlninja) - SQL Injection Tool
 * [mrash/fwsnort](https://github.com/mrash/fwsnort) - Application Layer IDS/IPS with iptables
 * [TheBeastofwar/linuxhacker](https://github.com/TheBeastofwar/linuxhacker) - 一款linux 内网渗透辅助工具
 * [wireghoul/doona](https://github.com/wireghoul/doona) - Network based protocol fuzzer
@@ -1193,8 +1192,8 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [unspecific/nmap-tools](https://github.com/unspecific/nmap-tools) - Set of tools written in Perl circa 2002
 * [pentestmonkey/ident-user-enum](https://github.com/pentestmonkey/ident-user-enum) - ident-user-enum is a simple PERL script to query the ident service (113/TCP) in order to determine the owner of the process listening on each TCP port of a target system.
 * [htrgouvea/harpoon](https://github.com/htrgouvea/harpoon) - [W.I.P] An ecosystem of crawlers for detecting: leaks, sensitive data exposure and attempts exfiltration of data
-* [BishopFox/ProxyListReliabilityCheck](https://github.com/BishopFox/ProxyListReliabilityCheck) - Perl script to test the reliability of a list of open web proxies.
 * [The-McGrail-Foundation/MIMEDefang](https://github.com/The-McGrail-Foundation/MIMEDefang) - MIMEDefang is an e-mail filtering tool that works with the Sendmail “Milter” library. MIMEDefang lets you express your filtering policies in Perl rather than C, making it quick and easy to filter or manipulate your mail.
+* [BishopFox/ProxyListReliabilityCheck](https://github.com/BishopFox/ProxyListReliabilityCheck) - Perl script to test the reliability of a list of open web proxies.
 * [CiscoCXSecurity/ssl-cipher-suite-enum](https://github.com/CiscoCXSecurity/ssl-cipher-suite-enum) - ssl-cipher-suite enum is a Perl script to enumerate supported SSL cipher suites supported by network services (principally HTTPS)
 * [briandfoy/cpan-security-advisory](https://github.com/briandfoy/cpan-security-advisory) - CPAN Security Advisory Database
 * [vti/cpan-audit-deprecated](https://github.com/vti/cpan-audit-deprecated) - Check CPAN modules for known security vulnerabilities *(archived)*
@@ -1240,9 +1239,9 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [keydet89/RegRipper4.0](https://github.com/keydet89/RegRipper4.0) - RegRipper4.0
 * [RealityNet/hotoloti](https://github.com/RealityNet/hotoloti) - documentation, scripts, tools related to Zena Forensics (http://blog.digital-forensics.it)
 * [jindroush/albituzka](https://github.com/jindroush/albituzka) - Reverzní inženýrství Albi Kouzelného čtení
+* [brimorlabs/rdpieces](https://github.com/brimorlabs/rdpieces) - The home of the BriMor Labs rdpieces Perl script that tries to rebuild parsed RDP Bitmap Cache images
 * [keydet89/Events-Ripper](https://github.com/keydet89/Events-Ripper) - Project based on RegRipper, to extract add'l value/pivot points from TLN events file
 * [openvehicles/CAN-RE-Tool](https://github.com/openvehicles/CAN-RE-Tool) - A reverse engineering tool for systems based on CAN bus communications
-* [brimorlabs/rdpieces](https://github.com/brimorlabs/rdpieces) - The home of the BriMor Labs rdpieces Perl script that tries to rebuild parsed RDP Bitmap Cache images
 * [MahdiSafsafi/opcodesDB](https://github.com/MahdiSafsafi/opcodesDB) - x86-64 | ARM (AArch32/AArch64/THUMB) full instruction set.
 * [Falseclock/UEFI-dumper](https://github.com/Falseclock/UEFI-dumper) - simple perl script to get access to your Insyde Bios hidden menus
 * [dpavlin/perl-Mifare-MAD](https://github.com/dpavlin/perl-Mifare-MAD) - pretty print Mifare Classic MAD - Mifare Application Directory from dump files
@@ -1315,8 +1314,8 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [cowsay-org/cowsay](https://github.com/cowsay-org/cowsay) - apjanke's fork of the classic cowsay project
 * [briandfoy/PerlPowerTools](https://github.com/briandfoy/PerlPowerTools) - Perl Power Tools
 * [datacharmer/mysql-sandbox](https://github.com/datacharmer/mysql-sandbox) - Quick and painless install of one or more MySQL servers in the same host. *(archived)*
-* [colorgcc/colorgcc](https://github.com/colorgcc/colorgcc) - colorgcc is a perl script to colorize gcc output. I'm collecting random patches and changes
 * [gregkh/bti](https://github.com/gregkh/bti) - bash twitter ididocy
+* [colorgcc/colorgcc](https://github.com/colorgcc/colorgcc) - colorgcc is a perl script to colorize gcc output. I'm collecting random patches and changes
 * [jimeh/manservant](https://github.com/jimeh/manservant) - Browse man pages in style with your personal manservant.
 * [s-aska/dropbox-api-command](https://github.com/s-aska/dropbox-api-command) - command line interface to access Dropbox API *(archived)*
 * [kiamazi/kateb](https://github.com/kiamazi/kateb) - Install and update free Farsi fonts
@@ -1327,15 +1326,15 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [kazuho/kaztools](https://github.com/kazuho/kaztools) - shellscripts and utilities for myself
 * [HariSekhon/Spotify-tools](https://github.com/HariSekhon/Spotify-tools) - Spotify Tools - Playlists Backups, Spotify CLI, URI translator, duplication detection / removal, API search queries, API automation etc.
 * [jeremija/unipicker](https://github.com/jeremija/unipicker) - Search unicode characters in console and copy to clipboard
-* [raszi/colorize](https://github.com/raszi/colorize) - Log colorizer perl script
 * [trapd00r/utils](https://github.com/trapd00r/utils) - Small useful utilities for everyday work
+* [raszi/colorize](https://github.com/raszi/colorize) - Log colorizer perl script
 * [peterkeen/calorific](https://github.com/peterkeen/calorific) - Command-line nutrient tracking tool *(archived)*
 * [andrewnimmo/rick-sanders-imap-tools](https://github.com/andrewnimmo/rick-sanders-imap-tools) - What is the IMAP Tools Set? It is a set of Perl programs for use with IMAP servers.
 * [lhost/sendxmpp](https://github.com/lhost/sendxmpp) - perl-script to send xmpp (jabber), similar to what mail(1) does for mail.
 * [gnp/psh](https://github.com/gnp/psh) - Perl Shell (psh) — Aspiring to be your primary login shell
 * [grantm/bcvi](https://github.com/grantm/bcvi) - Back-channel vi
-* [kraih/kefctl](https://github.com/kraih/kefctl) - Command line application for controlling KEF speakers
 * [tobert/perl-ssh-tools](https://github.com/tobert/perl-ssh-tools) - A more capable DSH / cluster ssh suite
+* [kraih/kefctl](https://github.com/kraih/kefctl) - Command line application for controlling KEF speakers
 * [zehm/sendEmail](https://github.com/zehm/sendEmail) - SendEmail is a lightweight, command line SMTP email client. If you have the need to send email from a command line, this free program is perfect: simple to use and feature rich. It was designed to be used in bash scripts, batch files, Perl programs and web sites, but is quite adaptable and will likely meet your requirements. SendEmail is written in Perl and is unique in that it requires NO MODULES. It has an intuitive and flexible set of command-line options, making it very easy to learn and use. SendEmail is licensed under the GNU GPL, either version 2 of the License or (at your option) any later version. [Supported Platforms: Linux, BSD, OS X, Windows 98, Windows NT, Windows 2000, & Windows XP]
 * [duckduckgo/p5-app-duckpan](https://github.com/duckduckgo/p5-app-duckpan) - DuckDuckHack OpenSource Development Application *(archived)*
 * [kablamo/git-spark](https://github.com/kablamo/git-spark) - Plot your commit history on the command line with sparklines. A mash up of git and spark and Perl.
@@ -1343,11 +1342,11 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [swannman/pdf2gerb](https://github.com/swannman/pdf2gerb) - Perl script converts PDF files to Gerber format
 * [rjbs/App-Cmd](https://github.com/rjbs/App-Cmd) - perl framework for testable, extensible command line apps
 * [cpan-authors/speedtest](https://github.com/cpan-authors/speedtest) - Perl CLI for speedtest.net
-* [Easy-Forex/Verify-emails](https://github.com/Easy-Forex/Verify-emails) - Quick perl script to check a list of email addresses for valid and bogus.
 * [kngenie/ias3upload](https://github.com/kngenie/ias3upload) - simple Perl script for uploading files to Internet Archive through its S3-like interface
+* [Easy-Forex/Verify-emails](https://github.com/Easy-Forex/Verify-emails) - Quick perl script to check a list of email addresses for valid and bogus.
 * [adobe-type-tools/perl-scripts](https://github.com/adobe-type-tools/perl-scripts) - Command-line Perl Scripts
-* [aartoni/schema2ldif](https://github.com/aartoni/schema2ldif) - schema2ldif : tool to convert .schema to .ldif files and mange them live into an openldap server
 * [gbxyz/rdapper](https://github.com/gbxyz/rdapper) - A command-line RDAP client.
+* [aartoni/schema2ldif](https://github.com/aartoni/schema2ldif) - schema2ldif : tool to convert .schema to .ldif files and mange them live into an openldap server
 * [micans/bash-utils](https://github.com/micans/bash-utils) - Unix terminal histograms, sequencing depth and bar charts (hissyfit). Small data/file munge, morph, find and count scripts/functions in various languages, mostly bash and perl. For apparix see the apparix repository that is a sibling to this one.
 * [sushdm/git_svn_externals](https://github.com/sushdm/git_svn_externals) - A perl script to clone an SVN repository with externals, using git-svn
 * [licheng/gccfilter](https://github.com/licheng/gccfilter) - gccfilter is a perl filter to colorize and simplify (or expand) gcc diagnostic messages. gccfilter is particularly aimed at g++ (i.e. dealinging with C++) messages which can contain lot of template-related errors or warnings difficult to sort out.
@@ -1396,19 +1395,19 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [guo-yu/docor](https://github.com/guo-yu/docor) - a smart and tiny README maker using default manifest package.json
 * [yoshiki/markdown2impress](https://github.com/yoshiki/markdown2impress) - markdown2impress is script to convert markdown into presentation using impress.js.
 * [punchdrunker/iOSEmoji](https://github.com/punchdrunker/iOSEmoji) - information about unicode6 emoji used in iOS5 *(archived)*
-* [alecchen/doxygen-lua](https://github.com/alecchen/doxygen-lua) - Make Doxygen support Lua *(archived)*
 * [ap/titlecase](https://github.com/ap/titlecase) - John Gruber’s Title Case
 * [fnord0/hURL](https://github.com/fnord0/hURL) - hexadecimal & URL encoder + decoder
+* [alecchen/doxygen-lua](https://github.com/alecchen/doxygen-lua) - Make Doxygen support Lua *(archived)*
 * [jim-kirisame/jpgramma-cn-pdf-converter](https://github.com/jim-kirisame/jpgramma-cn-pdf-converter) - 一个将日语语法指南网页版转成pdf的小工具
 * [libwww-perl/URI](https://github.com/libwww-perl/URI) - The Perl URI module
-* [jonswar/perl-mason](https://github.com/jonswar/perl-mason) - Mason 2
 * [matteoacrossi/texprlcount](https://github.com/matteoacrossi/texprlcount) - Perl script that evaluates the word count of a tex document according to the PRL length guidelines
+* [jonswar/perl-mason](https://github.com/jonswar/perl-mason) - Mason 2
 * [Aralhach/bashobfus](https://github.com/Aralhach/bashobfus) - A small bash minifier/obfuscator written in Perl.
 * [openresty/lemplate](https://github.com/openresty/lemplate) - OpenResty/Lua template framework implementing Perl's TT2 templating language
 * [vti/text-haml](https://github.com/vti/text-haml) - Haml parser in Perl
 * [dankogai/p5-encode](https://github.com/dankogai/p5-encode) - Encode - character encodings (for Perl 5.8 or better)
-* [jjazzboss/colorbindiff](https://github.com/jjazzboss/colorbindiff) - A visual and colorized diff for binary files.
 * [grantm/Algorithm-CouponCode](https://github.com/grantm/Algorithm-CouponCode) - Perl library to generate and validate 'CouponCode' strings
+* [jjazzboss/colorbindiff](https://github.com/jjazzboss/colorbindiff) - A visual and colorized diff for binary files.
 * [gonzoua/EBook-EPUB](https://github.com/gonzoua/EBook-EPUB) - EBook::EPUB perl module for generating EPUB document
 * [fayland/perl-lingua-han](https://github.com/fayland/perl-lingua-han) - all Lingua::Han:: CPAN modules
 * [libraryhackers/library-callnumber-lc](https://github.com/libraryhackers/library-callnumber-lc) - Perl and Python modules for normalizing Library of Congress call numbers
@@ -1456,8 +1455,8 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [chicks-net/megamap](https://github.com/chicks-net/megamap) - MegaRAID® Linux drive map
 * [takehaya/Sys-Ebpf](https://github.com/takehaya/Sys-Ebpf) - Sys::Ebpf is a pure-perl library to read, modify and load eBPF programs and attach them to various hooks in the Linux kernel.In other words eBPF Loader for written in Perl.
 * [noordawod/gigasync](https://github.com/noordawod/gigasync) - Rsync-based Perl script to incrementally mirror enormous directory trees.
-* [RalXYZ/moyu.sh](https://github.com/RalXYZ/moyu.sh) - Junk file generator script
 * [Hopper262/classic-mac-utils](https://github.com/Hopper262/classic-mac-utils) - Perl scripts to handle resource forks and other old Mac formats.
+* [RalXYZ/moyu.sh](https://github.com/RalXYZ/moyu.sh) - Junk file generator script
 * [mdom/squaretag](https://github.com/mdom/squaretag) - Tag files using just the file name *(archived)*
 * [peterkeen/proclaunch](https://github.com/peterkeen/proclaunch) - A pure-perl process management system *(archived)*
 * [sweharris/MMB_Utils](https://github.com/sweharris/MMB_Utils) - Perl library and utilities for manipulating BBC MMB and SSD files
@@ -1553,8 +1552,8 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [Ovid/hop](https://github.com/Ovid/hop) - Higher Order Perl modules on the CPAN
 * [Ovid/Role-Basic](https://github.com/Ovid/Role-Basic) - Roles in Perl. Nothing else.
 * [graphviz-perl/Graph](https://github.com/graphviz-perl/Graph) - Perl class for direct graph data structures and algorithms
-* [stevan/p5-MOP](https://github.com/stevan/p5-MOP) - A Meta Object Protocol for Perl 5
 * [pflanze/functional-perl](https://github.com/pflanze/functional-perl) - Functional programming on Perl 5
+* [stevan/p5-MOP](https://github.com/stevan/p5-MOP) - A Meta Object Protocol for Perl 5
 * [tokuhirom/FormValidator-Lite](https://github.com/tokuhirom/FormValidator-Lite) - very lite and fast validation library for perl
 * [typester/object-container-perl](https://github.com/typester/object-container-perl) - simple object container
 * [sanko/Acme-Bitfield.pm](https://github.com/sanko/Acme-Bitfield.pm) - Bitmask for Tracking Boolean Sets
@@ -1579,8 +1578,8 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [jareddantis/unbrick_8960](https://github.com/jareddantis/unbrick_8960) - [DEPRECATED] A tool for unbricking MSM8960 devices in QDLOAD/SDBOOT mode *(archived)*
 * [khorton/nas_fan_control](https://github.com/khorton/nas_fan_control) - collection of scripts to control fan speed on NAS boxes
 * [robelix/hard-dj](https://github.com/robelix/hard-dj) - arduino based DJ MIDI cotroller using Harddisks as jog wheels
-* [DoctorWkt/CSCv2](https://github.com/DoctorWkt/CSCv2) - Version 2 of my Crazy Small CPU
 * [NasdaqGodzilla/UNISOC_SPRD_PAC_UNPAC](https://github.com/NasdaqGodzilla/UNISOC_SPRD_PAC_UNPAC) - 紫光展锐展讯SPRD刷机包pac文件解包提取img文件。Extract Images from .pac file from Spreadtrum Unisoc SPRD.
+* [DoctorWkt/CSCv2](https://github.com/DoctorWkt/CSCv2) - Version 2 of my Crazy Small CPU
 * [RFD-FHEM/RFFHEM](https://github.com/RFD-FHEM/RFFHEM) - Counterpart of SIGNALDuino, it's the code for FHEM to work with the data received from the uC
 * [klein0r/fhem-tasmota](https://github.com/klein0r/fhem-tasmota) - DEPRECATED - PLEASE USE MQTT2_DEVICE INSTEAD *(archived)*
 
@@ -1633,8 +1632,8 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [AnantharamanLab/METABOLIC](https://github.com/AnantharamanLab/METABOLIC) - A scalable high-throughput metabolic and biogeochemical functional trait profiler
 * [hewm2008/NGenomeSyn](https://github.com/hewm2008/NGenomeSyn) - Any Way to Show Multi genomic Synteny
 * [BGI-shenzhen/LDBlockShow](https://github.com/BGI-shenzhen/LDBlockShow) - LDBlockShow: a fast and convenient tool for visualizing linkage disequilibrium and haplotype blocks based on VCF files
-* [NBISweden/GAAS](https://github.com/NBISweden/GAAS) - Genome Assembly and Annotation Service code
 * [oushujun/LTR_retriever](https://github.com/oushujun/LTR_retriever) - LTR_retriever is a highly accurate and sensitive program for identification of LTR retrotransposons; The LTR Assembly Index (LAI) is also included in this package.
+* [NBISweden/GAAS](https://github.com/NBISweden/GAAS) - Genome Assembly and Annotation Service code
 * [AstraZeneca-NGS/VarDict](https://github.com/AstraZeneca-NGS/VarDict) - VarDict *(archived)*
 * [PASApipeline/PASApipeline](https://github.com/PASApipeline/PASApipeline) - PASA software
 * [konradjk/loftee](https://github.com/konradjk/loftee)
@@ -1651,39 +1650,39 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [maasha/biopieces](https://github.com/maasha/biopieces) - Biopieces is a bioinformatic framework of tools easily used and easily created.
 * [rpetit3/dragonflye](https://github.com/rpetit3/dragonflye) - :dragon: :fly: Assemble bacterial isolate genomes from Nanopore reads
 * [MabinogiX/VASP-script](https://github.com/MabinogiX/VASP-script)
-* [eead-csic-compbio/get_homologues](https://github.com/eead-csic-compbio/get_homologues) - GET_HOMOLOGUES: a versatile software package for pan-genome analysis
 * [EVidenceModeler/EVidenceModeler](https://github.com/EVidenceModeler/EVidenceModeler) - source code for EVM
+* [eead-csic-compbio/get_homologues](https://github.com/eead-csic-compbio/get_homologues) - GET_HOMOLOGUES: a versatile software package for pan-genome analysis
 * [NLM-DIR/vadr](https://github.com/NLM-DIR/vadr) - Viral Annotation DefineR: classification and annotation of viral sequences based on RefSeq annotation
 * [starskyzheng/panpop](https://github.com/starskyzheng/panpop) - Application of pan-genome for population
-* [tallulandrews/scRNASeqPipeline](https://github.com/tallulandrews/scRNASeqPipeline)
 * [shangshanzhizhe/Work_flow_of_population_genetics](https://github.com/shangshanzhizhe/Work_flow_of_population_genetics) - 整理常用的群体遗传学分析流程和脚本
+* [tallulandrews/scRNASeqPipeline](https://github.com/tallulandrews/scRNASeqPipeline)
 * [chasewnelson/SNPGenie](https://github.com/chasewnelson/SNPGenie) - Program for estimating πN/πS, dN/dS, and other diversity measures from next-generation sequencing data
 * [chrishah/MITObim](https://github.com/chrishah/MITObim) - MITObim - mitochondrial baiting and iterative mapping
 * [DiltheyLab/MetaMaps](https://github.com/DiltheyLab/MetaMaps) - Long-read metagenomic analysis
+* [rlabduke/MolProbity](https://github.com/rlabduke/MolProbity) - Protein and nucleic acid validation service
 * [Dfam-consortium/TETools](https://github.com/Dfam-consortium/TETools) - Dfam Transposable Element Tools Docker container.
+* [dcouvin/CRISPRCasFinder](https://github.com/dcouvin/CRISPRCasFinder) - A Perl script allowing to identify CRISPR arrays and associated Cas proteins from DNA sequences
 * [jaswindersingh2/SPOT-RNA](https://github.com/jaswindersingh2/SPOT-RNA) - RNA Secondary Structure Prediction using an Ensemble of Two-dimensional Deep Neural Networks and Transfer Learning.
 * [yjx1217/simuG](https://github.com/yjx1217/simuG) - simuG: a general-purpose genome simulator
-* [dcouvin/CRISPRCasFinder](https://github.com/dcouvin/CRISPRCasFinder) - A Perl script allowing to identify CRISPR arrays and associated Cas proteins from DNA sequences
-* [rlabduke/MolProbity](https://github.com/rlabduke/MolProbity) - Protein and nucleic acid validation service
+* [SionBayliss/PIRATE](https://github.com/SionBayliss/PIRATE) - A toolbox for pangenome analysis and threshold evaluation.
 * [shenwei356/bio_scripts](https://github.com/shenwei356/bio_scripts) - Practical, reusable scripts for bioinformatics
 * [simroux/VirSorter](https://github.com/simroux/VirSorter) - Source code of the VirSorter tool, also available as an App on CyVerse/iVirus (https://de.iplantcollaborative.org/de/)
-* [SionBayliss/PIRATE](https://github.com/SionBayliss/PIRATE) - A toolbox for pangenome analysis and threshold evaluation.
 * [arrogantrobot/23andme2vcf](https://github.com/arrogantrobot/23andme2vcf) - convert your 23andme raw file to VCF | DEPRECATED, please see https://github.com/plantimals/2vcf
 * [ewels/clusterflow](https://github.com/ewels/clusterflow) - A pipelining tool to automate and standardise bioinformatics analyses on cluster environments. *(archived)*
-* [JustinChu/JupiterPlot](https://github.com/JustinChu/JupiterPlot) - A Circos-based tool to visualize genome assembly consistency or synteny between assemblies.
 * [JiaoLaboratory/CRAQ](https://github.com/JiaoLaboratory/CRAQ) - Identification of errors in draft genome assemblies with single-base pair resolution for quality assessment and improvement
+* [JustinChu/JupiterPlot](https://github.com/JustinChu/JupiterPlot) - A Circos-based tool to visualize genome assembly consistency or synteny between assemblies.
+* [vastgroup/vast-tools](https://github.com/vastgroup/vast-tools) - A toolset for profiling alternative splicing events in RNA-Seq data.
 * [tderrien/FEELnc](https://github.com/tderrien/FEELnc) - FEELnc : FlExible Extraction of LncRNA
 * [sujaikumar/assemblage](https://github.com/sujaikumar/assemblage) - Tools for working with second gen assemblies, fasta sequences, etc
-* [vastgroup/vast-tools](https://github.com/vastgroup/vast-tools) - A toolset for profiling alternative splicing events in RNA-Seq data.
 * [biosql/biosql](https://github.com/biosql/biosql)
 * [HRGV/phyloFlash](https://github.com/HRGV/phyloFlash) - phyloFlash - A pipeline to rapidly reconstruct the SSU rRNAs and explore phylogenetic composition of an illumina (meta)genomic dataset.
 * [xie186/ViewBS](https://github.com/xie186/ViewBS) - ViewBS - a powerful toolkit for visualization of high-throughput bisulfite sequencing data
-* [adigenova/wengan](https://github.com/adigenova/wengan) - An accurate and ultra-fast hybrid genome assembler
 * [bruceravel/demeter](https://github.com/bruceravel/demeter) - Process and analyze X-ray Absorption Spectroscopy data using Feff and either Larch or Ifeffit.
 * [chenlianfu/geta](https://github.com/chenlianfu/geta)
+* [adigenova/wengan](https://github.com/adigenova/wengan) - An accurate and ultra-fast hybrid genome assembler
 * [4ureliek/Parsing-RepeatMasker-Outputs](https://github.com/4ureliek/Parsing-RepeatMasker-Outputs) - Few scripts facilitating the extraction of info from Repeat Masker .out files
 * [ArimaGenomics/mapping_pipeline](https://github.com/ArimaGenomics/mapping_pipeline) - Mapping pipeline for data generated using Arima-HiC
-* [Ensembl/ensembl](https://github.com/Ensembl/ensembl) - The Ensembl Core Perl API and SQL schema
+* [Ensembl/ensembl](https://github.com/Ensembl/ensembl) - The Ensembl Core Perl API and SQL schema *(archived)*
 * [bcgsc/mirna](https://github.com/bcgsc/mirna) - microRNA profiling pipeline
 * [RyanCook94/inphared](https://github.com/RyanCook94/inphared) - Providing up-to-date phage genome databases, metrics and useful input files for a number of bioinformatic pipelines.
 * [gjospin/PhyloSift](https://github.com/gjospin/PhyloSift) - Phylogenetic and taxonomic analysis for genomes and metagenomes
@@ -1694,16 +1693,16 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [apetkau/orthomcl-pipeline](https://github.com/apetkau/orthomcl-pipeline) - Automates running of OrthoMCL software from http://orthomcl.org/common/downloads/software/v2.0/
 * [LANL-Bioinformatics/EDGE](https://github.com/LANL-Bioinformatics/EDGE) - EDGE is a highly adaptable bioinformatics platform that allows laboratories to quickly analyze and interpret genomic sequence data.
 * [genome/gms](https://github.com/genome/gms) - The Genome Modeling System installer *(archived)*
+* [kjolley/BIGSdb](https://github.com/kjolley/BIGSdb) - Bacterial Isolate Genome Sequence Database (BIGSdb): A platform for gene-by-gene bacterial population annotation and analysis.
 * [piercelab/antibody_benchmark](https://github.com/piercelab/antibody_benchmark) - Antibody-Antigen Docking and Affinity Benchmark
 * [Spiritdude/Slicer4RTN](https://github.com/Spiritdude/Slicer4RTN) - Conic slicer utilizing planar slicers for 4-axis Rotating Tilted Nozzle (RTN) 3D printers
-* [kjolley/BIGSdb](https://github.com/kjolley/BIGSdb) - Bacterial Isolate Genome Sequence Database (BIGSdb): A platform for gene-by-gene bacterial population annotation and analysis.
 * [matutani/nocgen](https://github.com/matutani/nocgen) - NoC (Network-on-Chip) generator that generates Verilog HDL model of NoC consisting of on-chip routers
 * [UUPharmacometrics/PsN](https://github.com/UUPharmacometrics/PsN) - Perl-Speaks-NONMEM
 * [dekkerlab/cworld-dekker](https://github.com/dekkerlab/cworld-dekker) - perl cworld module and collection of utility/analysis scripts for C data (3C, 4C, 5C, Hi-C)
 * [vinuesa/get_phylomarkers](https://github.com/vinuesa/get_phylomarkers) - A pipeline to select optimal markers for microbial phylogenomics and species tree estimation using the multispecies coalescent and concatenation approaches
 * [Ensembl/ensembl-compara](https://github.com/Ensembl/ensembl-compara) - The Ensembl Compara Perl API and SQL schema
 * [Sunhh/NGS_data_processing](https://github.com/Sunhh/NGS_data_processing) - Tool set for processing fasta/fastq/table formated data. Usually they are perl scripts.
-* [Ensembl/ensembl-hive](https://github.com/Ensembl/ensembl-hive) - EnsEMBL Hive - a system for creating and running pipelines on a distributed compute resource
+* [Ensembl/ensembl-hive](https://github.com/Ensembl/ensembl-hive) - EnsEMBL Hive - a system for creating and running pipelines on a distributed compute resource *(archived)*
 * [ding-lab/hotspot3d](https://github.com/ding-lab/hotspot3d) - 3D hotspot mutation proximity analysis tool
 * [egonozer/in_silico_pcr](https://github.com/egonozer/in_silico_pcr) - Perl script for simulating PCR reactions. Extract sequences from a query based on primer sequences.
 * [tao-bioinfo/gff3sort](https://github.com/tao-bioinfo/gff3sort) - GFF3sort: A Perl Script to sort gff3 files and produce suitable results for tabix tools
@@ -1754,25 +1753,29 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [menavaur/Autobench](https://github.com/menavaur/Autobench)
 * [ingydotnet/...](https://github.com/ingydotnet/...) - Dot Dot Dot
 * [barzan/dbseer](https://github.com/barzan/dbseer) - DBSeer
-* [omniti-labs/pgtreats](https://github.com/omniti-labs/pgtreats) - Tasty treats for PostgreSQL
 * [satoru-takeuchi/elkdat](https://github.com/satoru-takeuchi/elkdat) - ELKDAT: easy linux kernel development and test tool
+* [omniti-labs/pgtreats](https://github.com/omniti-labs/pgtreats) - Tasty treats for PostgreSQL
+* [itouhiro/PixelMplus](https://github.com/itouhiro/PixelMplus) - TrueType outline fonts like 8-bit bitmap fonts
 * [sp1ritCS/gtk-android-builder](https://github.com/sp1ritCS/gtk-android-builder) - Pixiewood - Build GTK applications for Android
 * [cgutteridge/geocraft](https://github.com/cgutteridge/geocraft)
 * [PDLPorters/pdl](https://github.com/PDLPorters/pdl) - Scientific computing with Perl
-* [itouhiro/PixelMplus](https://github.com/itouhiro/PixelMplus) - TrueType outline fonts like 8-bit bitmap fonts
-* [xdata-skylark/libskylark](https://github.com/xdata-skylark/libskylark) - Sketching-based Distributed Matrix Computations for Machine Learning
 * [curl/stats](https://github.com/curl/stats) - Scripts for generating project statistics and for plotting them as graphs.
+* [xdata-skylark/libskylark](https://github.com/xdata-skylark/libskylark) - Sketching-based Distributed Matrix Computations for Machine Learning
 * [embermap/ember-cli-tailwind](https://github.com/embermap/ember-cli-tailwind) - Adds Tailwind CSS to your app or addon
 * [gknops/adHocGenerate](https://github.com/gknops/adHocGenerate) - Wireless ad hoc distribution of iOS applications
-* [ZANSIN-sec/ZANSIN](https://github.com/ZANSIN-sec/ZANSIN)
 * [aKaReZa75/Embedded-C](https://github.com/aKaReZa75/Embedded-C) - Embedded-C provides tutorials and examples for C programming tailored for microcontrollers, focusing on essential concepts and memory management.
+* [ZANSIN-sec/ZANSIN](https://github.com/ZANSIN-sec/ZANSIN)
+* [otherjoel/thenotepad](https://github.com/otherjoel/thenotepad) - 📓🍎 A tech notebook
 * [saiftynet/GUIDeFATE](https://github.com/saiftynet/GUIDeFATE) - GUI Design From A Text Editor
-* [otherjoel/thenotepad](https://github.com/otherjoel/thenotepad) - 📓🍎An experimental blog written in Pollen / Racket
 * [shmilee/T450-Hackintosh](https://github.com/shmilee/T450-Hackintosh) - T450-Hackintosh *(archived)*
 * [liangclab/HERA](https://github.com/liangclab/HERA)
 * [vernnobile/NunitoFont](https://github.com/vernnobile/NunitoFont) - repo for the Nunito Font family
 * [OpenDDRdotORG/OpenDDR-Resources](https://github.com/OpenDDRdotORG/OpenDDR-Resources) - OpenDDR resources
+* [Planteome/plant-ontology](https://github.com/Planteome/plant-ontology) - Repository for the Plant Ontology
 * [Webconverger/webc](https://github.com/Webconverger/webc) - Webconverger's curated chroot from which updates originate
+* [JJ/IV](https://github.com/JJ/IV) - Asignatura de infraestructuras virtuales para el Grado de Informática
+* [Lamarcke/i3-on-wsl](https://github.com/Lamarcke/i3-on-wsl) - Custom i3 config that "just works" for WSL2
+* [philippe44/LMS-ShairTunes2W](https://github.com/philippe44/LMS-ShairTunes2W) - Airtunes with LMS (fork of https://github.com/disaster123/shairport2_plugin)
 * [gbxyz/webidx](https://github.com/gbxyz/webidx) - webidx is a client-side search engine for static websites.
 * [blogs-perl-org/blogs.perl.org](https://github.com/blogs-perl-org/blogs.perl.org) - Templates and stuff for the blogs.perl.org web site
 * [sophiehuiberts/Bootimg-scripts](https://github.com/sophiehuiberts/Bootimg-scripts) - Perl scripts for unpacking and repackaging Android boot.img's. I did not write these, just sharing.
@@ -1784,9 +1787,10 @@ A curated list of awesome Perl frameworks, libraries and software.
 * [sass/perl-libsass](https://github.com/sass/perl-libsass) - Perl bindings for libsass (CSS::Sass) *(archived)*
 * [schwern/Sex](https://github.com/schwern/Sex) - Perl teaches the birds and the bees
 * [tanjiti/perl_tools](https://github.com/tanjiti/perl_tools) - perl小工具
-* [raku-community-modules/raku-bench](https://github.com/raku-community-modules/raku-bench) - Benchmark and compare Raku implementations against Perl
-* [rudism/NetAuthority](https://github.com/rudism/NetAuthority) - Historical perl code that ran the original NetAuthority.org site *(archived)*
 * [mojolicious/mojo-mcp](https://github.com/mojolicious/mojo-mcp) - Perl SDK for Model Context Protocol servers and clients
+* [raku-community-modules/raku-bench](https://github.com/raku-community-modules/raku-bench) - Benchmark and compare Raku implementations against Perl
 * [tangerzhang/my_script](https://github.com/tangerzhang/my_script) - my commonly used perl script
 * [Taryck/idrive](https://github.com/Taryck/idrive) - idrive scripts (perl)
 * [sanko/Acme-MCP.pm](https://github.com/sanko/Acme-MCP.pm) - Cheap Model Context Protocol (MCP) Server
+* [rudism/NetAuthority](https://github.com/rudism/NetAuthority) - Historical perl code that ran the original NetAuthority.org site
+* [Yancy-app/Yancy](https://github.com/Yancy-app/Yancy) - The Best Web Framework Deserves the Best Content Management System
